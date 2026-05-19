@@ -1,6 +1,6 @@
 {
   "name": "capacitor-email-link",
-  "version": "0.0.1",
+  "version": "8.0.2",
   "description": "Open the mail app of the user's choice",
   "main": "dist/plugin.cjs.js",
   "module": "dist/esm/index.js",
